@@ -1,0 +1,15 @@
+<html>
+  <body>
+    <h1>Studio</h1>
+    <form method='post'>
+      <label for='car_design_brief'>Car Design Brief:</label><br>
+      <textarea id='car_design_brief' name='car_design_brief'></textarea><br>
+      <label for='h-captcha-response'>hCaptcha:</label><br>
+      <input type='text' id='h-captcha-response' name='h-captcha-response'><br>
+      <input type='submit' value='Generate Concept'>
+    </form>
+    {% if image_url %}
+      <img src='{{ image_url }}'>
+    {% endif %}
+  </body>
+</html>

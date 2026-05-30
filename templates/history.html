@@ -1,0 +1,10 @@
+<html>
+  <body>
+    <h1>History</h1>
+    <ul>
+      {% for design in design_history %}
+        <li>{{ design.car_design_brief }} <img src='{{ design.image_url }}'></li>
+      {% endfor %}
+    </ul>
+  </body>
+</html>
